@@ -1,0 +1,3 @@
+# PostgreSQL dependencies for database export functionality
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0

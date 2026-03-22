@@ -1,0 +1,6 @@
+# Core dependencies (no external packages required for CSV/JSON export)
+
+# Optional dependencies for PostgreSQL support
+# Uncomment the following lines to enable PostgreSQL export:
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0
